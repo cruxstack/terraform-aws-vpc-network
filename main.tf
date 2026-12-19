@@ -48,7 +48,7 @@ data "aws_region" "current" {
 
 module "vpc" {
   source  = "cloudposse/vpc/aws"
-  version = "3.0.0"
+  version = "3.0.1"
 
   ipv4_primary_cidr_block          = var.vpc_ipv4_cidr
   assign_generated_ipv6_cidr_block = var.vpc_ipv6_cidr_auto_assigned
@@ -114,7 +114,7 @@ module "privatelink_vpc_endpoint_sg" {
 
 module "privatelink_vpc_endpoints" {
   source  = "cloudposse/vpc/aws//modules/vpc-endpoints"
-  version = "3.0.0"
+  version = "3.0.1"
 
   enabled                 = local.privatelink_enabled
   vpc_id                  = module.vpc.vpc_id
