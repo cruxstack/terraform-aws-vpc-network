@@ -42,7 +42,7 @@ variable "subnet_ipv4_cidrs" {
 
 variable "public_subnets_enabled" {
   type        = bool
-  description = "Toggle for creating public subnets. If false, public subnets won't be created."
+  description = "Toggle for creating public subnets. If false, public subnets and NAT won't be created."
   default     = true
 }
 
