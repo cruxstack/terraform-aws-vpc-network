@@ -77,7 +77,7 @@ output "vpc_default_security_group_id" {
 
 output "nat_ids" {
   value       = try(coalescelist(module.subnets.nat_gateway_ids, module.subnets.nat_instance_ids), [])
-  description = "IDs of the NAT Gateways."
+  description = "IDs of the NAT gateways or NAT instances."
 }
 
 output "nat_gateway_public_ips" {
