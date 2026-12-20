@@ -60,7 +60,7 @@ variable "public_subnets_extra_tags" {
 
 variable "private_subnets_extra_tags" {
   type        = map(string)
-  description = "Extra tags for NAT subnets."
+  description = "Extra tags for private subnets."
   default     = {}
 }
 
