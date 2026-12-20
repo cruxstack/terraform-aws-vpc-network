@@ -71,8 +71,8 @@ module "subnets" {
   igw_id                          = var.public_subnets_enabled ? [module.vpc.igw_id] : []
   map_public_ip_on_launch         = var.public_subnets_auto_assign_ip
   max_subnet_count                = local.subnet_max_count
-  nat_gateway_enabled             = lower(var.nat_type) == "gateway"
-  nat_instance_enabled            = lower(var.nat_type) == "instance"
+  nat_gateway_enabled             = var.public_subnets_enabled && lower(var.nat_type) == "gateway"
+  nat_instance_enabled            = var.public_subnets_enabled && lower(var.nat_type) == "instance"
   nat_instance_type               = var.nat_instance_size
   public_subnets_enabled          = var.public_subnets_enabled
   public_subnets_additional_tags  = var.public_subnets_extra_tags

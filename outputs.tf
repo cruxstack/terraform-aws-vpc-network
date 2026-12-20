@@ -96,5 +96,5 @@ output "privatelink_vpc_endpoints" {
   description = <<-EOF
     List of Interface VPC Endpoints in this VPC.
   EOF
-  value       = try(module.privatelink_vpc_endpoints[0].interface_vpc_endpoints, [])
+  value       = values(module.privatelink_vpc_endpoints.interface_vpc_endpoints_map)
 }

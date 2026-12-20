@@ -40,7 +40,7 @@ This module also accepts the [`cloudposse/label/null`](https://registry.terrafor
 | `availability_zone_ids` | List of AZ IDs for subnet creation. Overrides `availability_zones`. | `list(string)` | `[]` | no |
 | `subnet_max_count` | Maximum number of subnets to deploy. `0` deploys a subnet for each availability zone. | `number` | `0` | no |
 | `subnet_ipv4_cidrs` | List of CIDRs for subnets. Must maintain order. | `list(object)` | `[]` | no |
-| `public_subnets_enabled` | Toggle for creating public subnets. If false, public subnets won't be created. | `bool` | `true` | no |
+| `public_subnets_enabled` | Toggle for creating public subnets. If false, public subnets and NAT won't be created. | `bool` | `true` | no |
 | `public_subnets_auto_assign_ip` | Toggle for assigning a public IP address to instances in a public subnet. | `bool` | `true` | no |
 | `nat_type` | Type of NAT to create. Can be `gateway` or `instance`. | `string` | `"gateway"` | no |
 | `nat_instance_size` | Size of the NAT instance. Only used if `nat_type` is set to `instance`. | `string` | `"t3.nano"` | no |
